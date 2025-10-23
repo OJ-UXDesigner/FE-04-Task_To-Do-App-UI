@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - Modern To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+  </head>
+  <body>
+    <!-- Site Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="nav">
+          <!-- Brand Logo and Name -->
+          <a href="#" class="brand">
+            <div class="brand-mark"></div>
+            <span class="brand-text">TaskFlow</span>
+          </a>
+
+          <!-- Navigation Links -->
+          <div class="nav-center">
+            <nav class="nav-links">
+              <a href="#" class="nav-link">
+                <span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+              </a>
+              <a href="#" class="nav-link active">
+                <span class="material-symbols-outlined">task</span>
+                Tasks
+              </a>
+              <a href="#" class="nav-link">
+                <span class="material-symbols-outlined">calendar_month</span>
+                Calendar
+              </a>
+              <a href="#" class="nav-link">
+                <span class="material-symbols-outlined">analytics</span>
+                Analytics
+              </a>
+            </nav>
+          </div>
+
+          <!-- Header Actions: Search, Theme, Notifications, Add User, Avatar, Mobile Menu -->
+          <div class="nav-actions">
+            <!-- Search Bar -->
+            <div class="search-bar">
+              <span class="material-symbols-outlined">search</span>
+              <input type="text" placeholder="Search tasks..." />
+            </div>
+
+            <!-- User Action Buttons -->
+            <div class="user-actions">
+              <!-- Theme Toggle Button -->
+              <button class="icon-btn">
+                <span class="material-symbols-outlined">light_mode</span>
+              </button>
+
+              <!-- Notifications Button -->
+              <button class="icon-btn notification-btn">
+                <span class="material-symbols-outlined">notifications</span>
+                <div class="notification-badge">3</div>
+              </button>
+
+              <!-- Add User Button -->
+              <button class="icon-btn">
+                <span class="material-symbols-outlined">person_add</span>
+              </button>
+
+              <!-- User Avatar -->
+              <div class="user-avatar">
+                <span>JD</span>
+              </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="app-container">
+        <!-- Sidebar with filters -->
+        <aside class="sidebar">
+          <h2>
+            <span class="material-symbols-outlined">filter_list</span>Filters
+          </h2>
+          <ul class="filter-list">
+            <li class="filter-item active">
+              <span class="material-symbols-outlined">inbox</span>
+              All Tasks
+              <span class="count">8</span>
+            </li>
+            <li class="filter-item">
+              <span class="material-symbols-outlined">today</span>
+              Today
+              <span class="count">3</span>
+            </li>
+            <li class="filter-item">
+              <span class="material-symbols-outlined">upcoming</span>
+              Upcoming
+              <span class="count">4</span>
+            </li>
+            <li class="filter-item">
+              <span class="material-symbols-outlined">check_circle</span>
+              Completed
+              <span class="count">2</span>
+            </li>
+            <li class="filter-item">
+              <span class="material-symbols-outlined">work</span>
+              Work
+              <span class="count">5</span>
+            </li>
+            <li class="filter-item">
+              <span class="material-symbols-outlined">home</span>
+              Personal
+              <span class="count">3</span>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Main content area -->
+        <div class="main-content">
+          <!-- Add task form -->
+          <section class="add-task-form">
+            <form>
+              <div class="form-row">
+                <input
+                  type="text"
+                  class="task-input"
+                  placeholder="Add a new task..."
+                />
+                <button type="submit" class="btn btn-primary">
+                  <span class="material-symbols-outlined">add</span>
+                  Add Task
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Tasks list -->
+          <section class="tasks-container">
+            <div class="tasks-header">
+              <h2>
+                <span class="material-symbols-outlined"
+                  >format_list_bulleted</span
+                >My Tasks
+              </h2>
+              <div class="task-stats">
+                <div class="stat">
+                  <strong>6</strong>
+                  <span>Pending</span>
+                </div>
+                <div class="stat">
+                  <strong>2</strong>
+                  <span>Completed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tasks-list">
+              <!-- Task 1 -->
+              <div class="task-item">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Complete project proposal</div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">work</span>
+                      Work
+                    </div>
+                    <div>Due: Today</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Task 2 -->
+              <div class="task-item">
+                <div class="task-checkbox checked"></div>
+                <div class="task-content">
+                  <div class="task-title completed">Buy groceries</div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">home</span>
+                      Personal
+                    </div>
+                    <div>Completed</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Task 3 -->
+              <div class="task-item">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Schedule team meeting</div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">work</span>
+                      Work
+                    </div>
+                    <div>Due: Tomorrow</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Task 4 -->
+              <div class="task-item">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Read new book chapter</div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">home</span>
+                      Personal
+                    </div>
+                    <div>Due: Friday</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Task 5 -->
+              <div class="task-item">
+                <div class="task-checkbox checked"></div>
+                <div class="task-content">
+                  <div class="task-title completed">
+                    Call dentist for appointment
+                  </div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">home</span>
+                      Personal
+                    </div>
+                    <div>Completed</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Task 6 -->
+              <div class="task-item">
+                <div class="task-checkbox"></div>
+                <div class="task-content">
+                  <div class="task-title">Prepare presentation slides</div>
+                  <div class="task-meta">
+                    <div class="task-category">
+                      <span class="material-symbols-outlined">work</span>
+                      Work
+                    </div>
+                    <div>Due: Next Monday</div>
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <div class="action-btn edit">
+                    <span class="material-symbols-outlined">edit</span>
+                  </div>
+                  <div class="action-btn delete">
+                    <span class="material-symbols-outlined">delete</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
